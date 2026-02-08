@@ -1,82 +1,113 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\",
+  "WorkspaceRootPath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129121705_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:12trpo\\Migrations\\20260129121705_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\validations\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\validations\\empty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\empty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\rolesform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\rolesform.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\service\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\service\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\rolesform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\rolesform.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\validations\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\validations\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\service\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\data\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\\u0438\u0445\u0441 trpo-sp\\trpo\\12trpo\\12trpo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:12trpo\\Migrations\\20260129075841_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\profile.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\profile.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\studentformpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\studentformpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\migrations\\20260129121705_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\migrations\\20260129121705_initialdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\service\\basedbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\pages\\profile.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\pages\\profile.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\validations\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\observableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\validations\\empty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\empty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\validations\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\validations\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\validations\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|d:\\uchebnie\\isomatov_h\\trpo-sp\\trpo\\12trpo\\12trpo\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D8AD835C-8092-46B0-8DD3-111367E1E7F7}|12trpo\\12trpo.csproj|solutionrelative:12trpo\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,28 +117,143 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20260129121705_InitialDB.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129121705_InitialDB.cs",
-              "RelativeDocumentMoniker": "12trpo\\Migrations\\20260129121705_InitialDB.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129121705_InitialDB.cs",
-              "RelativeToolTip": "12trpo\\Migrations\\20260129121705_InitialDB.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "RolesService.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\RolesService.cs",
+              "RelativeDocumentMoniker": "12trpo\\Service\\RolesService.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\RolesService.cs",
+              "RelativeToolTip": "12trpo\\Service\\RolesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T12:17:06.046Z",
+              "WhenOpened": "2026-02-08T14:14:29.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\User.cs",
+              "RelativeDocumentMoniker": "12trpo\\Data\\User.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\User.cs",
+              "RelativeToolTip": "12trpo\\Data\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T07:38:36.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RolesForm.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\RolesForm.xaml",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\RolesForm.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\RolesForm.xaml",
+              "RelativeToolTip": "12trpo\\Pages\\RolesForm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-08T14:52:23.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "12trpo\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:38:26.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "12trpo\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "12trpo\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T07:31:35.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentFormPage.xaml.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml.cs",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\StudentFormPage.xaml.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml.cs",
+              "RelativeToolTip": "12trpo\\Pages\\StudentFormPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:45:26.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\UsersService.cs",
+              "RelativeDocumentMoniker": "12trpo\\Service\\UsersService.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\UsersService.cs",
+              "RelativeToolTip": "12trpo\\Service\\UsersService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:51:53.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Profile.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\Profile.xaml",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\Profile.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\Profile.xaml",
+              "RelativeToolTip": "12trpo\\Pages\\Profile.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-08T12:30:48.398Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\UserProfile.cs",
+              "RelativeDocumentMoniker": "12trpo\\Data\\UserProfile.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\UserProfile.cs",
+              "RelativeToolTip": "12trpo\\Data\\UserProfile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T12:20:28.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\Role.cs",
+              "RelativeDocumentMoniker": "12trpo\\Data\\Role.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\Role.cs",
+              "RelativeToolTip": "12trpo\\Data\\Role.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:03:19.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "App.xaml",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\App.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\App.xaml",
               "RelativeDocumentMoniker": "12trpo\\App.xaml",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\App.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\App.xaml",
               "RelativeToolTip": "12trpo\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-29T08:35:00.652Z",
@@ -115,11 +261,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
+              "Title": "RolesForm.xaml.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\RolesForm.xaml.cs",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\RolesForm.xaml.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\RolesForm.xaml.cs",
+              "RelativeToolTip": "12trpo\\Pages\\RolesForm.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwC4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T14:58:02.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml",
               "RelativeDocumentMoniker": "12trpo\\Pages\\MainPage.xaml",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml",
               "RelativeToolTip": "12trpo\\Pages\\MainPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-29T08:37:16.438Z",
@@ -127,11 +286,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 13,
               "Title": "StudentFormPage.xaml",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml",
               "RelativeDocumentMoniker": "12trpo\\Pages\\StudentFormPage.xaml",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml",
               "RelativeToolTip": "12trpo\\Pages\\StudentFormPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-29T08:40:51.747Z",
@@ -139,76 +298,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Login.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Login.cs",
-              "RelativeDocumentMoniker": "12trpo\\Validations\\Login.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Login.cs",
-              "RelativeToolTip": "12trpo\\Validations\\Login.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "20260129121705_InitialDB.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129121705_InitialDB.cs",
+              "RelativeDocumentMoniker": "12trpo\\Migrations\\20260129121705_InitialDB.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129121705_InitialDB.cs",
+              "RelativeToolTip": "12trpo\\Migrations\\20260129121705_InitialDB.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T11:15:32.135Z",
+              "WhenOpened": "2026-01-29T12:17:06.046Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Empty.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Empty.cs",
-              "RelativeDocumentMoniker": "12trpo\\Validations\\Empty.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Empty.cs",
-              "RelativeToolTip": "12trpo\\Validations\\Empty.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "Profile.xaml.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\Profile.xaml.cs",
+              "RelativeDocumentMoniker": "12trpo\\Pages\\Profile.xaml.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\Profile.xaml.cs",
+              "RelativeToolTip": "12trpo\\Pages\\Profile.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAtwCcAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T11:09:07.142Z",
+              "WhenOpened": "2026-02-08T12:36:42.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseDbService.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\BaseDbService.cs",
+              "RelativeDocumentMoniker": "12trpo\\Service\\BaseDbService.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\BaseDbService.cs",
+              "RelativeToolTip": "12trpo\\Service\\BaseDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:47:23.515Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\User.cs",
-              "RelativeDocumentMoniker": "12trpo\\Data\\User.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\User.cs",
-              "RelativeToolTip": "12trpo\\Data\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T07:38:36.164Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ObservableObject.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\ObservableObject.cs",
-              "RelativeDocumentMoniker": "12trpo\\ObservableObject.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\ObservableObject.cs",
-              "RelativeToolTip": "12trpo\\ObservableObject.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T09:04:11.234Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "12trpo\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml.cs",
-              "RelativeToolTip": "12trpo\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T06:40:02.384Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 17,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml",
               "RelativeDocumentMoniker": "12trpo\\MainWindow.xaml",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml",
               "RelativeToolTip": "12trpo\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-29T06:40:04.403Z",
@@ -216,37 +348,95 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 21,
+              "Title": "ObservableObject.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\ObservableObject.cs",
+              "RelativeDocumentMoniker": "12trpo\\ObservableObject.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\ObservableObject.cs",
+              "RelativeToolTip": "12trpo\\ObservableObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:04:11.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Login.cs",
+              "RelativeDocumentMoniker": "12trpo\\Validations\\Login.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Login.cs",
+              "RelativeToolTip": "12trpo\\Validations\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:15:32.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "12trpo\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\MainWindow.xaml.cs",
+              "RelativeToolTip": "12trpo\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T06:40:02.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainPage.g.i.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs",
+              "RelativeDocumentMoniker": "12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs",
+              "RelativeToolTip": "12trpo\\obj\\Debug\\net8.0-windows\\Pages\\MainPage.g.i.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAYwF0AAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T05:38:06.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Empty.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Empty.cs",
+              "RelativeDocumentMoniker": "12trpo\\Validations\\Empty.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Empty.cs",
+              "RelativeToolTip": "12trpo\\Validations\\Empty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:09:07.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
               "Title": "Password.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Password.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Password.cs",
               "RelativeDocumentMoniker": "12trpo\\Validations\\Password.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Password.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Password.cs",
               "RelativeToolTip": "12trpo\\Validations\\Password.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T11:05:06.201Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T11:05:06.201Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 24,
               "Title": "Email.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Email.cs",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Email.cs",
               "RelativeDocumentMoniker": "12trpo\\Validations\\Email.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Email.cs",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Validations\\Email.cs",
               "RelativeToolTip": "12trpo\\Validations\\Email.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T11:24:48.954Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T11:24:48.954Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 25,
               "Title": "ButtonStyles.xaml",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Styles\\ButtonStyles.xaml",
+              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Styles\\ButtonStyles.xaml",
               "RelativeDocumentMoniker": "12trpo\\Styles\\ButtonStyles.xaml",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Styles\\ButtonStyles.xaml",
+              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\Styles\\ButtonStyles.xaml",
               "RelativeToolTip": "12trpo\\Styles\\ButtonStyles.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-01-29T11:29:06.617Z",
@@ -254,81 +444,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "UsersService.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\UsersService.cs",
-              "RelativeDocumentMoniker": "12trpo\\Service\\UsersService.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\UsersService.cs",
-              "RelativeToolTip": "12trpo\\Service\\UsersService.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:51:53.971Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "BaseDbService.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\BaseDbService.cs",
-              "RelativeDocumentMoniker": "12trpo\\Service\\BaseDbService.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Service\\BaseDbService.cs",
-              "RelativeToolTip": "12trpo\\Service\\BaseDbService.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAABcAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:47:23.515Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "StudentFormPage.xaml.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml.cs",
-              "RelativeDocumentMoniker": "12trpo\\Pages\\StudentFormPage.xaml.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\StudentFormPage.xaml.cs",
-              "RelativeToolTip": "12trpo\\Pages\\StudentFormPage.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBcAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:45:26.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "12trpo\\Pages\\MainPage.xaml.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Pages\\MainPage.xaml.cs",
-              "RelativeToolTip": "12trpo\\Pages\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAkwDEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T08:38:26.788Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "12trpo\\Data\\AppDbContext.cs",
-              "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "12trpo\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T07:31:35.811Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 26,
               "Title": "20260129075841_InitialDB.cs",
               "DocumentMoniker": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs",
-              "RelativeDocumentMoniker": "12trpo\\Migrations\\20260129075841_InitialDB.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs",
               "ToolTip": "D:\\UCHEBNIE\\isomatov_h\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs",
-              "RelativeToolTip": "12trpo\\Migrations\\20260129075841_InitialDB.cs",
+              "RelativeToolTip": "..\\..\\..\\\u0418\u0425\u0421 trpo-sp\\TRPO\\12trpo\\12trpo\\Migrations\\20260129075841_InitialDB.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-29T07:58:41.931Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-29T07:58:41.931Z"
             }
           ]
         }

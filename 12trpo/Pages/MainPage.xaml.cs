@@ -12,8 +12,8 @@ namespace _12trpo.Pages
     public partial class MainPage : Page
     {
         public UsersService service { get; set; } = new();
-        public User? student { get; set; } = null;
-
+        public User? user { get; set; } = null;
+        public Role ?role { get; set; } = null;
         public MainPage()
         {
             InitializeComponent();
@@ -26,17 +26,33 @@ namespace _12trpo.Pages
 
         public void Edit(object sender, EventArgs e)
         {
-            if (student == null)
+            if (user == null)
             {
                 MessageBox.Show("Выберите элемент из списка!");
                 return;
             }
-            NavigationService.Navigate(new StudentFormPage(student));
+            NavigationService.Navigate(new StudentFormPage(user));
         }
-
+        public void go_profile(object sender, EventArgs e)
+        {
+            if (user == null)
+            {
+                MessageBox.Show("Выберите запись!");
+                return;
+            }
+            NavigationService.Navigate(new Profile(user));
+        }
+        
+             public void go_roles(object sender, EventArgs e)
+        {
+            if (user != null) {
+                role = user.Role;
+            }
+            NavigationService.Navigate(new RolesForm());
+        }
         public void remove(object sender, EventArgs e)
         {
-            if (student == null)
+            if (user == null)
             {
                 MessageBox.Show("Выберите запись!");
                 return;
@@ -44,7 +60,7 @@ namespace _12trpo.Pages
             if (MessageBox.Show("Вы действительно хотите удалить запись?", "Удалить?",
             MessageBoxButton.YesNo) == MessageBoxResult.Yes)
             {
-                service.Remove(student);
+                service.Remove(user);
             }
         }
     }

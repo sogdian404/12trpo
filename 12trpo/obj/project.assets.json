@@ -5033,11 +5033,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\UCHEBNIE\\isomatov_h\\ИХС trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
+      "projectUniqueName": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
       "projectName": "12trpo",
-      "projectPath": "D:\\UCHEBNIE\\isomatov_h\\ИХС trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
+      "projectPath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
       "packagesPath": "C:\\Users\\sogdian404\\.nuget\\packages\\",
-      "outputPath": "D:\\UCHEBNIE\\isomatov_h\\ИХС trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\",
+      "outputPath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
