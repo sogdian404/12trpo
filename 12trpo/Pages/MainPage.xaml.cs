@@ -17,6 +17,7 @@ namespace _12trpo.Pages
         public MainPage()
         {
             InitializeComponent();
+            service.GetAll();
         }
 
         public void go_form(object sender, EventArgs e)
@@ -40,7 +41,23 @@ namespace _12trpo.Pages
                 MessageBox.Show("Выберите запись!");
                 return;
             }
-            NavigationService.Navigate(new Profile(user));
+            if (user.UserProfile == null)
+            {
+                if (MessageBox.Show("У пользователя нет профиля, создать новый?", "Пустой профиль",
+            MessageBoxButton.YesNo) == MessageBoxResult.Yes)
+                {
+                    user.UserProfile = new UserProfile();
+                    user.HaveProfile = true;
+                    Manager._user = user;
+                    NavigationService.Navigate(new Profile(user));
+                }
+            }
+            else
+            {
+                Manager._user = user;
+                NavigationService.Navigate(new Profile(user));
+            }
+
         }
         
              public void go_roles(object sender, EventArgs e)
@@ -62,6 +79,12 @@ namespace _12trpo.Pages
             {
                 service.Remove(user);
             }
+        }
+
+        private void go_groups(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new GroupsPage());
+
         }
     }
 }

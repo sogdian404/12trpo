@@ -26,6 +26,8 @@
             <Button Click="remove">Удалить</Button>
             <Button Click="go_profile">Открыть профиль</Button>
             <Button Click="go_roles">Роли</Button>
+            <Button Click="go_groups">Группы</Button>
+
         </StackPanel>
         <ListView Grid.Row="1" ItemsSource="{Binding service.Users}" MouseDoubleClick="Edit" SelectedItem="{Binding user}">
             <ListView.ItemTemplate>

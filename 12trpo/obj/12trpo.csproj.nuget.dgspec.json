@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj": {}
+    "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\12trpo.csproj": {}
   },
   "projects": {
-    "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj": {
+    "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\12trpo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
+        "projectUniqueName": "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
         "projectName": "12trpo",
-        "projectPath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
+        "projectPath": "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
         "packagesPath": "C:\\Users\\sogdian404\\.nuget\\packages\\",
-        "outputPath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\obj\\",
+        "outputPath": "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -89,7 +89,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

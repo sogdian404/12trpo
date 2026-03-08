@@ -1,0 +1,75 @@
+﻿using _12trpo.Data;
+using _12trpo.Service;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+
+namespace _12trpo.Pages
+{
+    /// <summary>
+    /// Логика взаимодействия для GroupMembersPage.xaml
+    /// </summary>
+    public partial class GroupMembersPage : Page
+    {
+         UserInterestGroupService service = new UserInterestGroupService();
+        InterestGroup _group { get; set; } = new InterestGroup();
+        UserInterestGroup user {  get; set; } = new UserInterestGroup();
+        public GroupMembersPage(InterestGroup group)
+        {
+            InitializeComponent();
+            _group = group;
+            DataContext = user;
+            NewUserPanel.DataContext = user;
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void btnAddMember_Click(object sender, RoutedEventArgs e)
+        {
+            if (cbUsers.SelectedItem is User selectedUser)
+            {
+                var service = new UserInterestGroupService();
+
+                // Получаем роль из ComboBox (например, True если Модератор)
+                bool isModerator = (cbRole.SelectedItem as ComboBoxItem)?.Content.ToString() == "Модератор";
+
+                service.AddUserToGroup(
+                    selectedUser.Id,
+                    _currentGroup.Id,
+                    dpJoinedAt.SelectedDate ?? DateTime.Now,
+                    isModerator
+                );
+
+                // Обновить список в DataGrid
+                LoadMembers();
+            }
+        }
+
+        private void LoadMembers()
+        {
+            var service = new UserInterestGroupService();
+            // Загружаем участников вместе с данными пользователей
+            var members = service.GetGroupMembers(_currentGroup.Id);
+            dgMembers.ItemsSource = members;
+        }
+    }
+}

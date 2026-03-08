@@ -19,10 +19,18 @@ namespace _12trpo.Pages
         public StudentFormPage(User? _editStudent = null)
         {
             InitializeComponent();
+            
             if (_editStudent != null)
             {
+                HaveProfile.Visibility = Visibility.Hidden;
                 _user = _editStudent;
                 isEdit = true;
+                if (_user.Role != null && RolesService.Roles != null)
+                {
+                    _user.Role = RolesService.Roles.FirstOrDefault(r => r.Id == _user.Role.Id);
+                }
+                
+
             }
             DataContext = _user;
             temp.Login = _user.Login;
@@ -34,8 +42,8 @@ namespace _12trpo.Pages
 
         private void save(object sender, RoutedEventArgs e)
         {
-           
-            if (_user.Login == "" || _user.Password == "" || _user.Email == "" || _user.Name == "")
+            
+            if (_user.Login == "" || _user.Password == "" || _user.Email == "" || _user.Name == ""||!(RolesService.Roles.Contains(_user.Role)))
             {
                 MessageBox.Show("Заполните все поля");
                     return;
@@ -51,14 +59,23 @@ namespace _12trpo.Pages
                 MessageBox.Show("Исправьте ошибки валидации!");
                 return;
             }
-          
-            if (isEdit)
+            if (HaveProfile.IsChecked == true)
+            {
+                _user.UserProfile = new();
+            }
+            if (!isEdit)
+            {
+                _user.UserProfile = null;
+                _service.Add(_user);
+                NavigationService.GoBack();
+
+            }
+            else if (isEdit && _user.UserProfile != null)
             {
                 _service.Commit();
+                NavigationService.GoBack();
+                return;
             }
-            else
-                _service.Add(_user);
-            NavigationService.GoBack();
         }
 
         private void back(object sender, RoutedEventArgs e)

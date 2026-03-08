@@ -22,6 +22,30 @@ namespace _12trpo.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("_12trpo.Data.InterestGroup", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Title")
+                        .IsUnique();
+
+                    b.ToTable("InterestGroups");
+                });
+
             modelBuilder.Entity("_12trpo.Data.Role", b =>
                 {
                     b.Property<int>("Id")
@@ -54,6 +78,9 @@ namespace _12trpo.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<bool>("HaveProfile")
+                        .HasColumnType("bit");
+
                     b.Property<string>("Login")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
@@ -74,6 +101,27 @@ namespace _12trpo.Migrations
                     b.HasIndex("RoleId");
 
                     b.ToTable("Users");
+                });
+
+            modelBuilder.Entity("_12trpo.Data.UserInterestGroup", b =>
+                {
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("InterestGroupId")
+                        .HasColumnType("int");
+
+                    b.Property<bool>("IsModerator")
+                        .HasColumnType("bit");
+
+                    b.Property<DateTime>("JoinedAt")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("UserId", "InterestGroupId");
+
+                    b.HasIndex("InterestGroupId");
+
+                    b.ToTable("UserInterestGroups");
                 });
 
             modelBuilder.Entity("_12trpo.Data.UserProfile", b =>
@@ -112,6 +160,25 @@ namespace _12trpo.Migrations
                     b.Navigation("Role");
                 });
 
+            modelBuilder.Entity("_12trpo.Data.UserInterestGroup", b =>
+                {
+                    b.HasOne("_12trpo.Data.InterestGroup", "InterestGroup")
+                        .WithMany("UserInterestGroups")
+                        .HasForeignKey("InterestGroupId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("_12trpo.Data.User", "User")
+                        .WithMany("UserInterestGroups")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("InterestGroup");
+
+                    b.Navigation("User");
+                });
+
             modelBuilder.Entity("_12trpo.Data.UserProfile", b =>
                 {
                     b.HasOne("_12trpo.Data.User", "User")
@@ -123,6 +190,11 @@ namespace _12trpo.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("_12trpo.Data.InterestGroup", b =>
+                {
+                    b.Navigation("UserInterestGroups");
+                });
+
             modelBuilder.Entity("_12trpo.Data.Role", b =>
                 {
                     b.Navigation("Users");
@@ -130,6 +202,8 @@ namespace _12trpo.Migrations
 
             modelBuilder.Entity("_12trpo.Data.User", b =>
                 {
+                    b.Navigation("UserInterestGroups");
+
                     b.Navigation("UserProfile")
                         .IsRequired();
                 });

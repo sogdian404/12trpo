@@ -15,7 +15,7 @@ namespace _12trpo.Data
             get => _id;
             set => SetProperty(ref _id, value);
         }
-        private string avatarUrl = "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\media\\userpic.png";
+        private string avatarUrl = "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\media\\user.png";
         public string AvatarUrl
         {
             get => avatarUrl;
@@ -27,7 +27,7 @@ namespace _12trpo.Data
             get => _phone;
             set => SetProperty(ref _phone, value);
         }
-        private DateTime birthday = DateTime.Now.AddYears(-18);
+        private DateTime birthday;
         public DateTime Birthday
         {
             get => birthday;

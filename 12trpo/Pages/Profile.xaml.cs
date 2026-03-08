@@ -1,6 +1,6 @@
 ﻿using _12trpo.Data;
 using _12trpo.Service;
-using _12trpo.Validations;
+using System.Collections.ObjectModel;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -24,63 +24,78 @@ namespace _12trpo.Pages
     public partial class Profile : Page
     {
         private UsersService _service = new();
-        public User _user = new();
+        public User _user { get; set; } = new();
         private bool isEdit = false;
+        private bool isNew = false;
         private UserProfile temp = new UserProfile();
-        public Profile(User? _editProfile = null)
+        public ObservableCollection<UserInterestGroup> UserGroups { get; set; } = new();
+        public UserInterestGroupService uigService { get; set; } = new();
+        public Profile(User? _editProfile = null, bool? isNew = false)
         {
-            
             InitializeComponent();
+            if (isNew == true)
+            {
+                _user = Manager._user;
+            }
             if (_editProfile != null)
             {
-                _user.UserProfile = _editProfile.UserProfile;
+                _user = _editProfile;
                 isEdit = true;
             }
-            if (_user.UserProfile == null)
-                _user.UserProfile = new UserProfile();
             DataContext = _user.UserProfile;
-            temp.AvatarUrl = _user.UserProfile.AvatarUrl;
-            temp.Phone = _user.UserProfile.Phone;
-            temp.Birthday = _user.UserProfile.Birthday;
-            temp.Bio = _user.UserProfile.Bio;
+            if (_user.UserProfile != null)
+            {
+                temp.AvatarUrl = _user.UserProfile.AvatarUrl;
+                temp.Phone = _user.UserProfile.Phone;
+                temp.Birthday = _user.UserProfile.Birthday;
+                temp.Bio = _user.UserProfile.Bio;
+            }
+            else
+            {
+                _user.UserProfile = new UserProfile();
+            }
+            GroupsPanel.DataContext = this;
+            uigService.GetUserGroups(_user.Id);
         }
-        
-       
+
 
         private void save(object sender, RoutedEventArgs e)
         {
-
-            if (_user.UserProfile.AvatarUrl == "" || _user.UserProfile.Phone == "" || _user.UserProfile.Bio == "")
+            if (_user.UserProfile.AvatarUrl == "" )
             {
-                MessageBox.Show("Заполните все поля корректно");
+                MessageBox.Show("Заполните фото профиля");
                 return;
             }
-
-            if (isEdit)
+            if (_user.UserProfile == null)
+            {
+                _service.Add(_user);
+            }
+            else if (_user.UserProfile != null)
             {
                 _service.Commit();
             }
-            else
-                _service.Add(_user);
-            NavigationService.GoBack();
+
+            NavigationService.Navigate(new MainPage());
         }
 
         private void back(object sender, RoutedEventArgs e)
         {
-            if (isEdit)
+            if (isNew)
+            {
+                _user.UserProfile = null;
+            }
+            else if (isEdit)
             {
                 _user.UserProfile.AvatarUrl = temp.AvatarUrl;
                 _user.UserProfile.Phone = temp.Phone;
                 _user.UserProfile.Birthday = temp.Birthday;
                 _user.UserProfile.Bio = temp.Bio;
+                
             }
 
-            NavigationService.GoBack();
+
+                NavigationService.GoBack();
         }
 
-        private void Image_GiveFeedback(object sender, GiveFeedbackEventArgs e)
-        {
-
-        }
     }
 }

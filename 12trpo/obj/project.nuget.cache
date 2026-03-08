@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "EoCOXD9VGiQ=",
+  "dgSpecHash": "k3natoJ4650=",
   "success": true,
-  "projectFilePath": "D:\\UCHEBNIE\\isomatov_h\\trpo-sp\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
+  "projectFilePath": "D:\\Projects\\Гариев\\TRPO\\12trpo\\12trpo\\12trpo.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sogdian404\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\sogdian404\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

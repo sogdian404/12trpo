@@ -1,0 +1,66 @@
+﻿<Page x:Class="_12trpo.Pages.GroupMembersPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:_12trpo.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="GroupMembersPage">
+
+    <Page.Resources>
+        <Style TargetType="Button">
+            <Setter Property="Margin" Value="5" />
+            <Setter Property="Padding" Value="5" />
+        </Style>
+    </Page.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+            <Button Click="Button_Click_1">Удалить участника</Button>
+        </StackPanel>
+        <Button Grid.Column="1" HorizontalAlignment="Right" Click="Button_back">Назад</Button>
+
+        <ListView x:Name="lvMembers" Grid.Row="1" ItemsSource="{Binding service.Members}" SelectedItem="{Binding SelectedMember}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border HorizontalAlignment="Left" Padding="10" BorderBrush="Goldenrod" BorderThickness="1" Margin="10" CornerRadius="20" Background="WhiteSmoke">
+                    <StackPanel Margin="5">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="{Binding User.Name}" FontWeight="Bold" Margin="0,0,10,0"/>
+                            <TextBlock Text="{Binding JoinedAt, StringFormat={}{0:dd.MM.yyyy}}" Margin="0,0,10,0"/>
+                            <CheckBox Foreground="DarkGreen" IsChecked="{Binding IsModerator}" Margin="0,0,10,0">Модератор</CheckBox>
+                        </StackPanel>
+                        <StackPanel>
+                            <Image HorizontalAlignment="Left" Source="{Binding User.UserProfile.AvatarUrl}" Width="50" Height="50" Margin="5"/>
+                            <TextBlock Text="{Binding User.UserProfile.Phone}"/>
+                            <TextBlock Text="{Binding User.UserProfile.Birthday, StringFormat={}{0:dd.MM.yyyy}}"/>
+                            <TextBlock Text="{Binding User.UserProfile.Bio}"/>
+                        </StackPanel>
+                    </StackPanel>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <StackPanel Grid.Column="1" Grid.Row="1" x:Name="NewUserPanel" Margin="10">
+            <TextBlock>Пользователь:</TextBlock>
+            <ComboBox x:Name="cbUsers" DisplayMemberPath="Name" ItemsSource="{Binding usersService.Users}" SelectedItem="{Binding SelectedUser}"/>
+            <TextBlock>Роль:</TextBlock>
+            <ComboBox x:Name="cbRole">
+                <ComboBoxItem Content="Участник"/>
+                <ComboBoxItem Content="Модератор"/>
+            </ComboBox>
+            <TextBlock>Дата присоединения:</TextBlock>
+            <DatePicker x:Name="dpJoinedAt" SelectedDate="{Binding JoinedAt}"/>
+            <Button x:Name="btnAddMember" Click="btnAddMember_Click">Добавить участника</Button>
+        </StackPanel>
+    </Grid>
+</Page>

@@ -1,4 +1,5 @@
 ﻿using _12trpo.Validations;
+using System.Collections.ObjectModel;
 using System.Text.RegularExpressions;
 
 namespace _12trpo.Data
@@ -52,7 +53,13 @@ namespace _12trpo.Data
             get => _createdAt;
             set => SetProperty(ref _createdAt, value);
         }
-        private UserProfile _userProfile = new UserProfile();
+        private bool _haveProfile = false;
+        public bool HaveProfile
+        {
+            get => _haveProfile;
+            set => SetProperty(ref _haveProfile, value);
+        }
+        private UserProfile _userProfile = null;
         public UserProfile UserProfile
         {
             get => _userProfile;
@@ -69,6 +76,13 @@ namespace _12trpo.Data
         {
             get => _role;
             set => SetProperty(ref _role, value);
+        }
+
+        private ObservableCollection<UserInterestGroup> _userInterestGroups;
+        public ObservableCollection<UserInterestGroup> UserInterestGroups
+        {
+            get => _userInterestGroups;
+            set => SetProperty(ref _userInterestGroups, value);
         }
     }
 }

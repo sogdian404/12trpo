@@ -92,11 +92,12 @@
                 </ItemsControl>
                 <StackPanel>
                     <Label>Роль</Label>
-                    <ComboBox ItemsSource="{Binding Source={StaticResource rService}, Path=Roles}" DisplayMemberPath="Title" SelectedItem="{Binding Role}"/>
-
+                    <ComboBox x:Name="CMB" ItemsSource="{Binding Source={StaticResource rService}, Path=Roles}" DisplayMemberPath="Title" SelectedItem="{Binding Role, Mode=TwoWay}"/>
+                    <CheckBox x:Name="HaveProfile">Создать профиль</CheckBox>
                 </StackPanel>
             </StackPanel>
             <StackPanel Orientation="Horizontal">
+                
                 <Button  Click="save">Сохранить</Button>
                 <Button  Click="back">Назад</Button>
             </StackPanel>
